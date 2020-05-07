@@ -52,7 +52,7 @@ import Tooltip from 'components/Tooltip/Tooltip';
 ```
 import MdxLoader from 'containers/Service/Texts/MdxLoader';
 
-<MdxLoader src="Liturgies/Katekhumen/Antifon3/Antifon3" lang={props.lang} />
+<MdxLoader src="Liturgies/Katekhumen/Antifon3" lang={props.lang} />
 ```
 
-В папке `Liturgies/Katekhumen/Antifon3` должны быть файлы для всех языков: `Antifon3.ru.mdx`, `Antifon3.csj.mdx` и т.п.
+В папке `Liturgies/Katekhumen/Antifon3` должны быть файлы для всех языков: `ru.mdx`, `csj.mdx` и т.п.
